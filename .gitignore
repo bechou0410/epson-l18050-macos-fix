@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Proprietary installers & release archives (never commit)
+*.dmg
+*.pkg
+*.exe
+*.zip
+*.tar.gz
+*.tgz
+
+# Local build & scratch artifacts
+build/
+dist/
+.build/
+*.o
+*.tmp
+*.log
+*.swp
+*~
