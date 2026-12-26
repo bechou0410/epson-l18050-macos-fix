@@ -51,6 +51,10 @@ Bộ bản vá driver **Epson L18050 (macOS InkjetPrinter2 v13.45)** giúp đồ
 
 ---
 
+## Cài lần đầu trên Mac mini cắm USB
+
+Tải [gói USB cho Mac mini](https://github.com/bechou0410/epson-l18050-macos-fix/releases/tag/v13.45-4.0-usb.1), giải nén và mở `cai-mac-mini.command` trên máy cắm USB. Đọc [hướng dẫn cài và khôi phục](doc-truoc.txt) trước khi chạy. Gói dùng driver Epson 13.45 đã có trên máy và kiểm tra hàng đợi `EPSON_L18050_Series` trước khi gọi `install_fix.sh`. Nếu đã cài bằng gói USB, bỏ qua các bước cài bên dưới.
+
 ## Hướng dẫn cài đặt nhanh
 
 ### Bước 1: Tải gói cài đặt

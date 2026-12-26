@@ -1,0 +1,30 @@
+EPSON L18050  |  Bản vá 13.45 và Utility 4.0 cho máy Mac cắm USB
+
+Cài trên Mac mini đang cắm dây USB của máy in. Máy gửi lệnh qua mạng
+không cần chạy gói này. Gói dành cho lần cài bản vá đầu tiên, yêu cầu
+macOS 12 trở lên và driver Epson 13.45 chính hãng đã được cài đặt.
+
+1. Đợi các lệnh in trên Mac mini hoàn tất. Giải nén toàn bộ tệp ZIP.
+2. Mở cai-mac-mini.command trong thư mục vừa giải nén. Kiểm tra thông
+   báo rồi nhập mật khẩu quản trị của Mac mini khi Terminal yêu cầu.
+   Khi gõ mật khẩu, Terminal không hiện ký tự. Nhấn Return để tiếp tục.
+   Nếu cần chạy từ Terminal, mở Terminal tại thư mục đã giải nén rồi gõ
+   /bin/bash ./cai-mac-mini.command
+3. Chờ xác nhận hai bộ lọc đã được cài. Giữ lại thư mục này để có thể
+   khôi phục. Bộ cài sao lưu các tệp gốc rồi khởi động lại dịch vụ in.
+4. In thử một trang ngay trên Mac mini. Chọn đúng giấy trước khi in.
+   Mặc định là A3, Epson Matte, Normal, 720 dpi. Với giấy bóng, chọn
+   Photo Paper Glossy. Có thể đổi mặc định trong Epson L18050 Utility.
+5. Kiểm tra Chia sẻ máy in trên Mac mini. Nếu máy gửi lệnh vẫn báo
+   “Đang tìm máy in”, kiểm tra hàng đợi bên gửi trước khi in lại.
+   Bản vá trên máy cắm USB không thay đổi cách máy khác gửi lệnh.
+
+Khôi phục sau khi cài
+Chờ in xong, mở Terminal trong thư mục đã giải nén và chạy
+sudo /bin/bash ./uninstall_restore.sh
+Chỉ dùng khi có bản sao lưu do bộ cài tạo trên chính máy này.
+Không chạy trình gỡ nếu kiểm tra ban đầu đã dừng trước khi cài.
+
+Đây là bản vá cộng đồng. Gói không chứa bộ cài gốc Epson và không sửa
+CorelDRAW. Ứng dụng và các bộ lọc được ký cục bộ (ad hoc). Hãy đối chiếu
+SHA-256 của ZIP với bản trên GitHub trước khi cấp quyền quản trị.
