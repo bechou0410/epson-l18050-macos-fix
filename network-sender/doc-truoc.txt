@@ -1,0 +1,47 @@
+EPSON L18050  |  In qua mạng từ máy Mac gửi lệnh
+Bản 13.45-4.0-sender.1
+
+Dùng trên máy Mac chọn máy in được chia sẻ. Nếu bạn đang ngồi ở máy
+Mac cắm dây USB vào Epson, hãy dùng gói USB riêng.
+
+Khi nào cần dùng
+Máy gửi báo “Looking for printer” và lệnh chưa tới máy chia sẻ.
+Gói chuyển PDF qua IPPS để máy Mac cắm USB xử lý bằng driver Epson.
+Nếu đã in được qua IPPS, bạn có thể giữ ZIP để dự phòng.
+
+Trước khi chạy
+• Máy Mac cắm USB đã in được, đang thức và bật Chia sẻ máy in.
+• Máy gửi đã có hàng đợi chia sẻ EPSON L18050 Series với PPD Epson
+  13.45. Nếu thiếu, thêm máy chia sẻ trong Cài đặt hệ thống → Máy in
+  & Máy quét, chọn phần mềm EPSON L18050 Series 13.45.
+• Gói nhận dạng địa chỉ Bonjour IPPS có UUID hoặc địa chỉ IPPS trực
+  tiếp của hàng đợi CUPS. Không thay đổi hàng đợi USB hay PrintFab.
+• Chờ hàng đợi trống. Nếu có lệnh kẹt, kiểm tra bản gốc trước khi
+  tự hủy lệnh. Công cụ không hủy, in lại hay gửi trang thử.
+
+Cách cài
+1. Giải nén, mở cai-may-gui.command bằng tài khoản có quyền quản lý
+   máy in. Không dùng sudo. Nếu có nhiều hàng đợi, nhập đúng tên
+   trong danh sách.
+2. Đối chiếu tên hàng đợi và địa chỉ máy nhận. Gõ y rồi nhấn Return
+   để lưu cấu hình và áp dụng. Nhập n để thoát.
+3. Đóng rồi mở lại hộp thoại in. Chọn chính máy in vừa sửa, kiểm tra
+   khổ giấy và loại giấy, rồi in thử một trang. Thực hiện bảo trì
+   đầu phun và kiểm tra mực trên máy cắm USB.
+
+Chỉ kiểm tra
+Mở Terminal tại thư mục đã giải nén rồi chạy
+/bin/bash ./cai-may-gui.command --check
+
+Khôi phục
+Từ cùng tài khoản đã cài, mở Terminal tại thư mục đã giải nén rồi chạy
+/bin/bash ./cai-may-gui.command --restore
+Chọn đúng hàng đợi và nhập y. Lệnh chỉ phục hồi cấu hình đã được
+chính công cụ này sao lưu. Mỗi hàng đợi có thư mục riêng trong
+~/Library/Application Support/L18050-IPPS/
+Không gửi thư mục sao lưu cho người khác vì có địa chỉ mạng nội bộ.
+
+Tệp epson-l18050-ipps.ppd.gz trong ZIP là cấu hình tham chiếu của bản
+đã in thử thành công. Công cụ tạo PPD từ hàng đợi hiện có để giữ các
+tùy chọn giấy và màu của bạn. Không cần mở tệp .gz hay cài lại driver
+USB trên máy gửi. Cài lại driver có thể thay thế PPD của hàng đợi.

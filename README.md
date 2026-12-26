@@ -51,6 +51,10 @@ Bộ bản vá driver **Epson L18050 (macOS InkjetPrinter2 v13.45)** giúp đồ
 
 ---
 
+## Sửa lỗi “Looking for printer” trên máy Mac gửi lệnh
+
+[Tải ZIP cho máy gửi](https://github.com/bechou0410/epson-l18050-macos-fix/releases/download/v13.45-4.0-sender.1/epson-l18050-macos-13.45-network-sender.1.zip) và xem [hướng dẫn kiểm tra, cài và khôi phục](network-sender/doc-truoc.txt). Máy gửi cần có hàng đợi Epson L18050 13.45 được chia sẻ qua IPPS. Mở `cai-may-gui.command` trên máy gửi rồi xác nhận đúng đích. Công cụ sao lưu cấu hình, giữ các tùy chọn in và chuyển PDF sang máy Mac cắm USB để xử lý. Bỏ qua các bước cài USB bên dưới nếu bạn chỉ sửa máy gửi.
+
 ## Cài lần đầu trên Mac mini cắm USB
 
 Tải [gói USB cho Mac mini](https://github.com/bechou0410/epson-l18050-macos-fix/releases/tag/v13.45-4.0-usb.1), giải nén và mở `cai-mac-mini.command` trên máy cắm USB. Đọc [hướng dẫn cài và khôi phục](doc-truoc.txt) trước khi chạy. Gói dùng driver Epson 13.45 đã có trên máy và kiểm tra hàng đợi `EPSON_L18050_Series` trước khi gọi `install_fix.sh`. Nếu đã cài bằng gói USB, bỏ qua các bước cài bên dưới.
